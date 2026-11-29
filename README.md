@@ -14,7 +14,8 @@
   <img src="https://img.shields.io/badge/Bilibili-%E6%98%8E%E6%98%8E%E6%9C%88%E6%98%8E%E6%9C%8811019-8C0C02?logo=bilibili&logoColor=white" alt="Bilibili Name">
   <img src="https://img.shields.io/badge/Bilibili_UID-3707056078982013-ADFFF1?logo=data%3Aimage%2Fjpeg%3Bbase64%2C%2F9j%2F4AAQSkZJRgABAQEAYABgAAD%2F4QAiRXhpZgAATU0AKgAAAAgAAQESAAMAAAABAAEAAAAAAAD%2F2wBDAAIBAQIBAQICAgICAgICAwUDAwMDAwYEBAMFBwYHBwcGBwcICQsJCAgKCAcHCg0KCgsMDAwMBwkODw0MDgsMDAz%2F2wBDAQICAgMDAwYDAwYMCAcIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAz%2FwAARCAAKAA4DASIAAhEBAxEB%2F8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL%2F8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4%2BTl5ufo6erx8vP09fb3%2BPn6%2F8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL%2F8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3%2BPn6%2F9oADAMBAAIRAxEAPwD9lfE%2Bl2XhfUNTSyi1G%2Bc3Ms7Qya28TZlOXX5p1yuS20cBQpA99TwN4Y0vV%2FECXElxrlvPZWskMcD6zKRtd42feDKdzKyKAw6BiM810Vl4I0XWfGV%2FcXmkaXdzocLJNaxyOowp4JGerMfxPrWho%2BkWlv421N47W3R2jQlljAJJ69u%2BB%2BVAH%2F%2FZ" alt="Bilibili UID">
   <p><b>作者：</b> <a href="https://space.bilibili.com/3707056078982013">明明月明月11019</a></p>
-  <p><b>注意：</b> 本项目不保证绝对无 Bug 或严重漏洞，使用前请阅读 <a href="LICENSE">LICENSE 文件</a>。</p>
+  <p><b>注意：</b> 本项目采用 MIT License 开源协议，允许免费商用、修改和分发，但请保留原作者版权声明。本项目不保证绝对无 Bug，请自行评估风险。</p>
+  <p><b>使用前请阅读 <a href="LICENSE">LICENSE 文件</a></b></p>
 </div>
 
 ## 这是个什么东西？
@@ -79,7 +80,17 @@
 
 ---
 
+## License / 开源协议
+
+本项目采用 [MIT License](LICENSE) 开源协议。允许免费商用、修改和分发，但请保留原作者版权声明。
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+-
+---
+
 ## 更新日志
+
+### v0.1.1
+*   **docs**: 听取了社区建议，将开源协议更换为标准的 MIT License，规范了版权保留规则。
 
 ### v0.1.0
 *   **feat**：🎉🎉🎉 re 模块大更新！大幅度完善语法体系，极度接近 Python 的 re 模块。详见[此链接](https://github.com/MingYue11019bilibili/MyTools/compare/v0.0.9...v0.1.0)
