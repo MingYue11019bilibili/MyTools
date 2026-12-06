@@ -1,4 +1,4 @@
-﻿// re/Re_init.h
+﻿// Re/Re_init.h
 
 #pragma once
 
@@ -17,14 +17,6 @@
 #include "../Vector/GeneralVector/ToolGeneralVector.h"
 
 #define TOOL_RE_ARENA_SIZE 10240
-
-#ifdef _MSC_VER
-#define TOOL_THREAD_LOCAL __declspec(thread)
-#elif defined(__GNUC__) || defined(__clang__)
-#define TOOL_THREAD_LOCAL __thread
-#else
-#define TOOL_THREAD_LOCAL _Thread_local
-#endif // _MSC_VER
 
 #define toolrenulptr(T) (T*)NULL
 

@@ -39,4 +39,12 @@
 #define TOOLFUNC__ static inline
 #define TOOL_ASSERT(cond, msg) do { if (!(cond)){ fflush(stdout);fprintf(stderr, "\033[31m[命中断言！]\033[0m %s\n文件: %s\n行: %d\n条件: %s\n", msg, __FILE__, __LINE__, #cond);abort(); } } while (0)
 
+#ifdef _MSC_VER
+#define TOOL_THREAD_LOCAL __declspec(thread)
+#elif defined(__GNUC__) || defined(__clang__)
+#define TOOL_THREAD_LOCAL __thread
+#else
+#define TOOL_THREAD_LOCAL _Thread_local
+#endif // _MSC_VER
+
 #endif // MMYMYS_TOOLS_FAMILY_H

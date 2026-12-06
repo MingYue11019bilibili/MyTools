@@ -18,6 +18,8 @@
   <p><b>使用前请阅读 <a href="LICENSE">LICENSE 文件</a></b></p>
 </div>
 
+[快速上手](#快速上手) | [其他支持](#其他支持)
+
 ## 这是个什么东西？
 
 `MyTools` 是一个纯 C 语言实现的单头文件（Header-Only）工具库。它的初衷是为了解决 C 语言标准库在日常开发中缺失的拼图（比如没有动态数组、`strtok` 极度难用、跨平台控制台开发繁琐等）。
@@ -74,9 +76,12 @@
 
 ---
 
+# 其他支持
+
 当然，MyTools 也支持其他语言：
 
 1. [ Cpp ]( CppREADME.md )
+2. [ C++ 动态库 ]( CppDllREADME.md )
 
 ---
 
@@ -89,8 +94,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 更新日志
 
+### v0.2.0
+*   **feat and docs**：增加 C++ 的 DLL 文件，优化 README.md 表述
+
 ### v0.1.1
-*   **docs**: 听取了社区建议，将开源协议更换为标准的 MIT License，规范了版权保留规则。
+*   **docs**: 听取了社区建议，将开源协议更换为标准的 MIT License，规范了版权保留规则
 
 ### v0.1.0
 *   **feat**：🎉🎉🎉 re 模块大更新！大幅度完善语法体系，极度接近 Python 的 re 模块。详见[此链接](https://github.com/MingYue11019bilibili/MyTools/compare/v0.0.9...v0.1.0)
@@ -98,7 +106,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### v0.0.9
 *   **fix**：修复 re 没有头文件守卫问题
 ### v0.0.8
-*   **chore**：增加了 re 模块的检查部分，更多详见[此链接](https://github.com/MingYue11019bilibili/MyTools/compare/v0.0.7...v0.0.8)
+*   **feat**：增加了 re 模块的检查部分，更多详见[此链接](https://github.com/MingYue11019bilibili/MyTools/compare/v0.0.7...v0.0.8)
 ### v0.0.7
 *   **feat and chore**：增加 C++ 语言支持框架。删除 re 计划，原因：能力有限，目前对我来说并不现实。
 
